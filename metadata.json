@@ -1,0 +1,6 @@
+{
+  "name": "DALALX — Stock Market Productivity & Research Platform",
+  "description": "An Indian stock-market productivity, research, portfolio tracking, trading journal, and financial education platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
